@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-labelledby="avatarTitle">
+  <title id="avatarTitle">Monogram avatar for Muhammad Adnan — Hydrology × AI</title>
+  <defs>
+    <linearGradient id="avatarBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1d3e35"/>
+      <stop offset="1" stop-color="#091310"/>
+    </linearGradient>
+    <linearGradient id="avatarRiver" x1="0" y1="0" x2="0.7" y2="1">
+      <stop offset="0" stop-color="#9dc8bc"/>
+      <stop offset="1" stop-color="#4f8f83"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="400" height="400" fill="url(#avatarBg)"/>
+
+  <g fill="none" stroke="#2d574c" stroke-width="1.4" opacity="0.65">
+    <path d="M-20 118 C74 66 148 78 206 122 S336 178 430 122"/>
+    <path d="M-20 146 C74 94 150 106 208 150 S338 206 430 150"/>
+    <path d="M-20 174 C74 122 152 134 210 178 S340 234 430 178"/>
+    <path d="M-20 202 C74 150 154 162 212 206 S342 262 430 206"/>
+    <path d="M-20 230 C74 178 156 190 214 234 S344 290 430 234"/>
+    <path d="M-20 258 C74 206 158 218 216 262 S346 318 430 262"/>
+    <path d="M-20 286 C74 234 160 246 218 290 S348 346 430 290"/>
+    <path d="M-20 314 C74 262 162 274 220 318 S350 374 430 318"/>
+  </g>
+
+  <g fill="none" stroke="#3d6c5f" stroke-width="1" opacity="0.35">
+    <path d="M96 30 C120 130 78 220 116 390"/>
+    <path d="M128 20 C154 128 112 228 150 396"/>
+    <path d="M300 18 C270 130 314 224 282 392"/>
+    <path d="M332 26 C302 134 346 230 312 388"/>
+  </g>
+
+  <path d="M214 16 C228 88 186 132 204 196 S228 296 208 386"
+        fill="none" stroke="url(#avatarRiver)" stroke-width="11" stroke-linecap="round" opacity="0.85"/>
+  <path d="M120 132 C152 150 176 172 204 196" fill="none" stroke="url(#avatarRiver)" stroke-width="3.5" stroke-linecap="round" opacity="0.7"/>
+  <path d="M296 104 C262 132 232 166 204 196" fill="none" stroke="url(#avatarRiver)" stroke-width="3.5" stroke-linecap="round" opacity="0.7"/>
+
+  <circle cx="204" cy="196" r="8" fill="#d7a86e" stroke="#091310" stroke-width="3"/>
+  <circle cx="204" cy="196" r="16" fill="none" stroke="#d7a86e" stroke-width="1" opacity="0.45"/>
+
+  <text x="200" y="268" text-anchor="middle"
+        font-family="Georgia, 'Times New Roman', serif" font-size="128"
+        letter-spacing="-4" fill="#eef4ef">MA</text>
+
+  <text x="200" y="322" text-anchor="middle"
+        font-family="'Segoe UI', Arial, sans-serif" font-size="17"
+        letter-spacing="5" fill="#9dc8bc">HYDROLOGY × AI</text>
+
+  <text x="200" y="352" text-anchor="middle"
+        font-family="Consolas, 'Courier New', monospace" font-size="12"
+        letter-spacing="3" fill="#6f938a">DALIAN · CHINA</text>
+</svg>

@@ -1,11 +1,13 @@
 // Personal details are kept here so you can update them without editing the page layout.
-// Replace empty strings with your public academic links before publishing.
+// Leave a link empty ("") to hide it automatically. Only fill in links you have verified.
+
 window.SITE_CONFIG = {
-  name: "Adnan",
   email: "engr.adnan18@gmail.com",
+  institutionUrl: "https://www.dlut.edu.cn/",
+  cvFile: "assets/Muhammad_Adnan_Academic_CV.pdf",
   scholar: "",
   orcid: "",
   github: "",
-  linkedin: "",
-  cvFile: "assets/Muhammad_Adnan_Academic_CV.pdf" // Example: "assets/Adnan_CV.pdf"
+  linkedin: ""
 };
+

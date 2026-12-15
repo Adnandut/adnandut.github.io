@@ -1,0 +1,74 @@
+/*-----------------------------------*\
+  #custom.css
+  Site-specific details layered on top of style.css
+\*-----------------------------------*/
+
+/*-----------------------------------*\
+  #SIDEBAR
+\*-----------------------------------*/
+
+figure.avatar-box { flex-shrink: 0; }
+
+figure.avatar-box img {
+  outline: 2px solid var(--accent-strong);
+  outline-offset: 2px;
+  box-shadow: var(--shadow-2);
+}
+
+.info-content { min-width: 0; }
+
+.contact-info { min-width: 0; }
+
+.contact-info .contact-link {
+  overflow-wrap: anywhere;
+  line-height: 1.45;
+}
+
+.social-item .social-link {
+  transition: color var(--transition-1), transform var(--transition-1);
+}
+
+.social-item .social-link:hover { transform: translateY(-2px); }
+
+/* Empty social links are hidden by script.js */
+.social-list[hidden] { display: none; }
+
+.contact-link.disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/*-----------------------------------*\
+  #NAVBAR
+\*-----------------------------------*/
+
+.navbar-link {
+  letter-spacing: 0.2px;
+  white-space: nowrap;
+}
+
+/*-----------------------------------*\
+  #PROJECTS
+\*-----------------------------------*/
+
+.project-media { border: 1px solid var(--jet); }
+
+.project-img { display: block; }
+
+.project-text { visibility: visible; }
+
+/*-----------------------------------*\
+  #ACCESSIBILITY
+\*-----------------------------------*/
+
+@media (prefers-reduced-motion: reduce) {
+
+  html { scroll-behavior: auto; }
+
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+}

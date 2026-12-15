@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" width="600" height="420" role="img" aria-label="Abstract illustration of diffusion models turning noise into a smooth hydrological prediction">
+  <defs>
+    <linearGradient id="dfBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#13261f"/>
+      <stop offset="1" stop-color="#0a1310"/>
+    </linearGradient>
+    <linearGradient id="dfNoise" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6f938a"/>
+      <stop offset="1" stop-color="#9dc8bc"/>
+    </linearGradient>
+    <linearGradient id="dfCurve" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#4f8f83"/>
+      <stop offset="1" stop-color="#9dc8bc"/>
+    </linearGradient>
+    <pattern id="dfGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#1e3a32" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="600" height="420" fill="url(#dfBg)"/>
+  <rect width="600" height="420" fill="url(#dfGrid)" opacity="0.65"/>
+
+  <g fill="url(#dfNoise)" opacity="0.75">
+    <circle cx="66" cy="128" r="2.4"/><circle cx="92" cy="156" r="3"/><circle cx="120" cy="120" r="2"/>
+    <circle cx="146" cy="168" r="2.6"/><circle cx="72" cy="196" r="3.2"/><circle cx="104" cy="214" r="2.2"/>
+    <circle cx="134" cy="190" r="3"/><circle cx="164" cy="132" r="2.4"/><circle cx="188" cy="170" r="2.8"/>
+    <circle cx="82" cy="252" r="2.4"/><circle cx="114" cy="270" r="3"/><circle cx="146" cy="238" r="2.2"/>
+    <circle cx="176" cy="216" r="2.6"/><circle cx="206" cy="146" r="2.2"/><circle cx="214" cy="196" r="3"/>
+    <circle cx="64" cy="304" r="2.8"/><circle cx="100" cy="320" r="2.4"/><circle cx="136" cy="296" r="3.2"/>
+    <circle cx="170" cy="318" r="2.2"/><circle cx="204" cy="280" r="2.6"/><circle cx="226" cy="244" r="2"/>
+    <circle cx="196" cy="112" r="2"/><circle cx="240" cy="164" r="2.4"/><circle cx="252" cy="214" r="2"/>
+    <circle cx="228" cy="302" r="2.4"/><circle cx="162" cy="98" r="2.2"/>
+  </g>
+
+  <g stroke="#d7a86e" stroke-width="2.2" fill="none" stroke-linecap="round">
+    <path d="M286 210 L322 210" stroke-dasharray="5 6"/>
+    <path d="M312 198 L326 210 L312 222"/>
+  </g>
+  <text x="306" y="190" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="11" letter-spacing="2" fill="#d7a86e">DENOISE</text>
+
+  <line x1="278" y1="88" x2="278" y2="352" stroke="#2f574c" stroke-width="1" stroke-dasharray="4 7" opacity="0.8"/>
+
+  <path d="M356 286 C384 284 400 272 420 262 C446 250 458 214 480 208 C504 202 518 240 540 246 C554 250 564 246 574 248"
+        fill="none" stroke="url(#dfCurve)" stroke-width="4" stroke-linecap="round"/>
+  <path d="M356 286 C384 284 400 272 420 262 C446 250 458 214 480 208 C504 202 518 240 540 246 C554 250 564 246 574 248 L574 330 L356 330 Z"
+        fill="#7fb5a7" opacity="0.12"/>
+  <line x1="356" y1="330" x2="574" y2="330" stroke="#3a6a5d" stroke-width="1.1" stroke-dasharray="4 6"/>
+  <circle cx="480" cy="208" r="5.5" fill="#d7a86e" stroke="#0a1310" stroke-width="2.5"/>
+
+  <text x="36" y="40" font-family="Consolas, 'Courier New', monospace" font-size="13" letter-spacing="2.5" fill="#7fa79b">P / 04 — GENERATIVE AI</text>
+  <text x="564" y="40" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="13" letter-spacing="2.5" fill="#d7a86e">NOISE → PREDICTION</text>
+  <text x="36" y="386" font-family="Consolas, 'Courier New', monospace" font-size="12" letter-spacing="2" fill="#6f938a">DIFFUSION MODELS · PYTORCH · HYDROLOGICAL KNOWLEDGE</text>
+</svg>

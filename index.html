@@ -1,198 +1,1014 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f7f8f5">
-  <meta name="description" content="Adnan — PhD researcher at the intersection of hydrology, artificial intelligence, deep learning and transfer learning for streamflow prediction.">
-  <title>Adnan | Hydrology × Artificial Intelligence</title>
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Muhammad Adnan — PhD researcher working at the intersection of hydrology, artificial intelligence, deep learning and transfer learning for streamflow prediction.">
+  <meta name="theme-color" content="#0a100e">
+  <title>Muhammad Adnan | Hydrology × Artificial Intelligence</title>
+
+  <!-- favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+
+  <!-- custom css -->
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/custom.css">
+
+  <!-- google fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
-  <script defer src="config.js"></script>
-  <script defer src="script.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
 </head>
+
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header">
-    <a class="brand" href="#top" aria-label="Adnan home"><span class="brand-mark">A.</span><span>ADNAN <small>RESEARCH PORTFOLIO</small></span></a>
-    <button class="menu-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation"><span></span><span></span></button>
-    <nav id="site-nav" class="site-nav">
-      <a href="#about">About</a><a href="#research">Research</a><a href="#projects">Projects</a><a href="#publications">Publications</a><a href="#cv">Academic CV</a>
-      <a class="nav-contact" href="#contact">Get in touch <span>↗</span></a>
-    </nav>
-  </header>
 
-  <main id="main">
-    <section class="hero section-wrap" id="top">
-      <div class="hero-copy">
-        <div class="eyebrow"><span class="pulse"></span> PHD RESEARCHER · DALIAN, CHINA</div>
-        <h1>Understanding<br>water through <em>AI.</em></h1>
-        <p class="hero-lede">I work at the intersection of hydrology and artificial intelligence, exploring how machine learning can improve streamflow prediction and transfer knowledge across river basins.</p>
-        <div class="hero-actions">
-          <a class="button button-dark" href="#research">Explore my research <span>↘</span></a>
-          <a class="text-link" href="#contact">Connect with me <span>↗</span></a>
+  <main>
+
+    <aside class="sidebar" data-sidebar>
+
+      <div class="sidebar-info">
+
+        <figure class="avatar-box">
+          <img src="assets/images/avatar.svg" alt="Muhammad Adnan" width="150" height="150">
+        </figure>
+
+        <div class="info-content">
+          <h1 class="name" title="Muhammad Adnan">Muhammad Adnan</h1>
+
+          <p class="title">Hydrology / AI PhD Candidate</p>
         </div>
-        <div class="hero-meta">
-          <div><span class="meta-label">CURRENT POSITION</span><strong>PhD Candidate</strong></div>
-          <div><span class="meta-label">INSTITUTION</span><strong>Dalian University of Technology</strong></div>
-          <div><span class="meta-label">FIELD</span><strong>Hydrology · AI · Water Resources</strong></div>
-        </div>
-      </div>
-      <div class="hero-art" aria-label="Abstract illustration of a river basin and data-driven hydrological modelling">
-        <div class="art-topline"><span>HYDROLOGY / COMPUTATION</span><span>01 — 03</span></div>
-        <svg class="watershed" viewBox="0 0 620 560" role="img" aria-labelledby="watershed-title">
-          <title id="watershed-title">Abstract watershed contour lines flowing into a river network</title>
-          <defs>
-            <linearGradient id="river" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9dc8bc"/><stop offset="1" stop-color="#4f8f83"/></linearGradient>
-            <clipPath id="clip"><path d="M310 40 C440 72 558 155 548 280 C540 390 436 500 310 520 C165 505 60 405 70 270 C80 140 180 65 310 40Z"/></clipPath>
-          </defs>
-          <g clip-path="url(#clip)" fill="none" stroke="#a9b8a9" stroke-width="1.2" opacity=".78">
-            <path d="M-10 100 Q120 10 230 90 T650 85"/><path d="M-10 130 Q120 40 230 120 T650 115"/>
-            <path d="M-10 160 Q120 70 230 150 T650 145"/><path d="M-10 190 Q120 100 230 180 T650 175"/>
-            <path d="M-10 220 Q120 130 230 210 T650 205"/><path d="M-10 250 Q120 160 230 240 T650 235"/>
-            <path d="M-10 280 Q120 190 230 270 T650 265"/><path d="M-10 310 Q120 220 230 300 T650 295"/>
-            <path d="M-10 340 Q120 250 230 330 T650 325"/><path d="M-10 370 Q120 280 230 360 T650 355"/>
-            <path d="M-10 400 Q120 310 230 390 T650 385"/><path d="M-10 430 Q120 340 230 420 T650 415"/>
-            <path d="M-10 460 Q120 370 230 450 T650 445"/>
-            <path d="M130 0 Q180 130 105 230 T150 580"/><path d="M165 0 Q215 130 140 230 T185 580"/>
-            <path d="M200 0 Q250 130 175 230 T220 580"/><path d="M420 0 Q370 130 445 230 T400 580"/>
-            <path d="M455 0 Q405 130 480 230 T435 580"/><path d="M490 0 Q440 130 515 230 T470 580"/>
-          </g>
-          <g clip-path="url(#clip)" fill="none" stroke="url(#river)" stroke-linecap="round">
-            <path d="M312 55 C285 130 350 165 300 235 S330 340 310 515" stroke-width="9"/>
-            <path d="M90 170 C175 185 220 215 300 235" stroke-width="4"/>
-            <path d="M525 150 C435 175 370 210 300 235" stroke-width="4"/>
-            <path d="M100 370 C185 345 245 305 310 300" stroke-width="3"/>
-            <path d="M530 390 C435 355 380 325 310 300" stroke-width="3"/>
-            <path d="M185 80 C220 145 260 175 300 235" stroke-width="2.5"/>
-            <path d="M440 65 C395 145 355 180 300 235" stroke-width="2.5"/>
-          </g>
-          <g fill="#f7f8f5" stroke="#4f8f83" stroke-width="2">
-            <circle cx="312" cy="55" r="7"/><circle cx="90" cy="170" r="5"/><circle cx="525" cy="150" r="5"/>
-            <circle cx="100" cy="370" r="5"/><circle cx="530" cy="390" r="5"/><circle cx="310" cy="515" r="7"/>
-          </g>
-          <circle cx="310" cy="300" r="12" fill="#d7a86e" stroke="#f7f8f5" stroke-width="4"/>
-          <path d="M310 300 L405 270" stroke="#d7a86e" stroke-width="1.5" stroke-dasharray="3 5"/>
-          <text x="414" y="268" fill="#52635b" font-family="DM Mono" font-size="11">OUTLET / GAUGING</text>
-          <text x="310" y="548" text-anchor="middle" fill="#65756c" font-family="DM Mono" font-size="10" letter-spacing="2">BASIN → RIVER → PREDICTION</text>
-        </svg>
-        <div class="art-note"><span class="note-dot"></span> FROM CATCHMENT PROCESSES TO DATA-DRIVEN PREDICTION</div>
-      </div>
-      <div class="scroll-cue"><span></span> SCROLL TO EXPLORE</div>
-    </section>
 
-    <section class="intro-band">
-      <div class="section-wrap intro-grid">
-        <span class="section-index">01 / PROFILE</span>
-        <p>Hydrological systems are complex, but the tools we use to understand them should remain <em>interpretable, useful and grounded in the science of water.</em></p>
+        <button class="info_more-btn" data-sidebar-btn aria-expanded="false" aria-controls="sidebar-more">
+          <span>Show Contacts</span>
+
+          <ion-icon name="chevron-down"></ion-icon>
+        </button>
+
       </div>
-    </section>
 
-    <section class="content-section section-wrap" id="about">
-      <div class="section-heading"><span class="section-index">02 / ABOUT</span><h2>A researcher between<br><em>water science and AI.</em></h2></div>
-      <div class="about-grid">
-        <div class="about-main">
-          <p class="large-copy">I am a PhD researcher at <strong>Dalian University of Technology (DUT), China</strong>, in the PhD School of Hydraulics Engineering. My doctoral work focuses on data-driven rainfall–runoff modelling and catchment-scale streamflow prediction, with particular interest in transfer learning, cross-catchment generalisation and prediction in data-limited basins.</p>
-          <p>My research explores how meteorological inputs, catchment characteristics and hydrological knowledge can be used to build models that generalize beyond the basins on which they were trained. I am interested not only in predictive performance, but also in understanding why knowledge transfers between catchments and when it is likely to work.</p>
-          <p>I value methods that are scientifically meaningful and appropriately simple. Rather than adding complexity for its own sake, I am interested in connecting machine-learning methods with the physical and statistical information already available about river basins.</p>
-        </div>
-        <aside class="about-aside">
-          <div class="fact-card"><span class="meta-label">CURRENT ROLE</span><strong>PhD Candidate</strong><span>Dalian University of Technology</span></div>
-          <div class="fact-card"><span class="meta-label">RESEARCH DOMAIN</span><strong>Hydrology & AI</strong><span>Water resources · Deep learning</span></div>
-          <div class="fact-card"><span class="meta-label">RESEARCH QUESTION</span><strong>How can models learn across basins?</strong><span>Transferability, similarity and generalization</span></div>
-        </aside>
+      <div class="sidebar-info_more" id="sidebar-more">
+
+        <div class="separator"></div>
+
+        <ul class="contacts-list">
+
+          <li class="contact-item">
+
+            <div class="icon-box">
+              <ion-icon name="mail-outline"></ion-icon>
+            </div>
+
+            <div class="contact-info">
+              <p class="contact-title">Email</p>
+
+              <a href="mailto:engr.adnan18@gmail.com" class="contact-link" data-contact="email">engr.adnan18@gmail.com</a>
+            </div>
+
+          </li>
+
+          <li class="contact-item">
+
+            <div class="icon-box">
+              <ion-icon name="school-outline"></ion-icon>
+            </div>
+
+            <div class="contact-info">
+              <p class="contact-title">Institution</p>
+
+              <a href="https://www.dlut.edu.cn/" class="contact-link" data-contact="institution">Dalian University of Technology</a>
+            </div>
+
+          </li>
+
+          <li class="contact-item">
+
+            <div class="icon-box">
+              <ion-icon name="location-outline"></ion-icon>
+            </div>
+
+            <div class="contact-info">
+              <p class="contact-title">Currently</p>
+
+              <address>Dalian, China</address>
+            </div>
+
+          </li>
+
+          <li class="contact-item">
+
+            <div class="icon-box">
+              <ion-icon name="document-text-outline"></ion-icon>
+            </div>
+
+            <div class="contact-info">
+              <p class="contact-title">Academic CV</p>
+
+              <a href="assets/Muhammad_Adnan_Academic_CV.pdf" class="contact-link" data-contact="cv" download>Download PDF</a>
+            </div>
+
+          </li>
+
+        </ul>
+
+        <div class="separator"></div>
+
+        <ul class="social-list" data-social-list>
+
+          <li class="social-item" data-social-item>
+            <a href="#" class="social-link" data-contact="scholar" aria-label="Google Scholar" title="Google Scholar">
+              <ion-icon name="school-outline"></ion-icon>
+            </a>
+          </li>
+
+          <li class="social-item" data-social-item>
+            <a href="#" class="social-link" data-contact="orcid" aria-label="ORCID" title="ORCID">
+              <ion-icon name="finger-print-outline"></ion-icon>
+            </a>
+          </li>
+
+          <li class="social-item" data-social-item>
+            <a href="#" class="social-link" data-contact="github" aria-label="GitHub" title="GitHub">
+              <ion-icon name="logo-github"></ion-icon>
+            </a>
+          </li>
+
+          <li class="social-item" data-social-item>
+            <a href="#" class="social-link" data-contact="linkedin" aria-label="LinkedIn" title="LinkedIn">
+              <ion-icon name="logo-linkedin"></ion-icon>
+            </a>
+          </li>
+
+        </ul>
+
       </div>
-    </section>
 
-    <section class="research-section" id="research">
-      <div class="section-wrap">
-        <div class="section-heading light-heading"><span class="section-index">03 / RESEARCH INTERESTS</span><h2>Questions that guide<br><em>my research.</em></h2><p class="heading-note">Three connected themes within data-driven hydrological modelling.</p></div>
-        <div class="research-grid">
-          <article class="research-card">
-            <div class="card-number">01</div><div class="line-icon">↗</div>
-            <h3>Deep learning<br>for hydrology</h3>
-            <p>Rainfall–runoff modelling and streamflow prediction using sequence-learning approaches, including LSTM and encoder–decoder architectures.</p>
-            <div class="tag-list"><span>LSTM</span><span>Rainfall–runoff</span><span>Time series</span></div>
-          </article>
-          <article class="research-card featured">
-            <div class="card-number">02</div><div class="line-icon">⌘</div>
-            <h3>Transfer learning<br>across catchments</h3>
-            <p>Understanding how models trained in source basins can support prediction in target basins, and how catchment similarity can guide knowledge transfer.</p>
-            <div class="tag-list"><span>Catchment similarity</span><span>CAMELS</span><span>Generalization</span></div>
-          </article>
-          <article class="research-card">
-            <div class="card-number">03</div><div class="line-icon">∿</div>
-            <h3>Emerging AI<br>methods</h3>
-            <p>Exploring diffusion-based and other machine-learning approaches for hydrological prediction, with attention to how hydrological information can inform model learning.</p>
-            <div class="tag-list"><span>Diffusion models</span><span>PyTorch</span><span>Hydrological knowledge</span></div>
-          </article>
-        </div>
-      </div>
-    </section>
+    </aside>
 
-    <section class="content-section section-wrap" id="projects">
-      <div class="section-heading"><span class="section-index">04 / SELECTED WORK</span><h2>Research in<br><em>progress.</em></h2></div>
-      <p class="section-intro">A selection of research directions and technical work. These descriptions are intentionally high-level; project-specific results and code can be added when ready for public release.</p>
-      <div class="project-list">
-        <article class="project-row"><div class="project-id">P / 01</div><div class="project-content"><h3>Deep learning for rainfall–runoff modelling</h3><p>Reproducing and evaluating sequence-based hydrological models for mapping meteorological forcings to observed discharge, with attention to reproducibility and model performance.</p><div class="project-tags">NEURALHYDROLOGY · TORCHHYDRO · LSTM</div></div><div class="project-arrow">↗</div></article>
-        <article class="project-row"><div class="project-id">P / 02</div><div class="project-content"><h3>Transfer learning between source and target basins</h3><p>Investigating how pretraining, target-basin data and basin selection affect streamflow prediction in ungauged or data-limited catchments.</p><div class="project-tags">TRANSFER LEARNING · CAMELS-US · NSE</div></div><div class="project-arrow">↗</div></article>
-        <article class="project-row"><div class="project-id">P / 03</div><div class="project-content"><h3>Catchment similarity for knowledge transfer</h3><p>Exploring hydrological signatures, climate and physiographic attributes, and learned representations to characterize relationships between catchments and inform transfer strategies.</p><div class="project-tags">HYDROLOGICAL SIGNATURES · CLUSTERING · SIMILARITY</div></div><div class="project-arrow">↗</div></article>
-        <article class="project-row"><div class="project-id">P / 04</div><div class="project-content"><h3>Diffusion models for hydrological prediction</h3><p>Assessing diffusion-based modelling and transfer-learning strategies, including the challenge of adapting learned representations to hydrological prediction tasks.</p><div class="project-tags">DIFFUSION MODELS · PYTORCH · MODEL TRANSFER</div></div><div class="project-arrow">↗</div></article>
-      </div>
-    </section>
+    <!--
+      - #main-content
+    -->
 
-    <section class="tools-section">
-      <div class="section-wrap tools-grid">
-        <div><span class="section-index">05 / METHODS & TOOLS</span><h2>My research<br><em>toolkit.</em></h2><p>Tools and methods used in my research. This list can be refined as the project portfolio develops.</p></div>
-        <div class="tool-groups">
-          <div class="tool-group"><span>PROGRAMMING & ML</span><div class="tool-chips"><b>Python</b><b>R</b><b>MATLAB (basic)</b><b>Data analysis</b><b>Visualization</b></div></div>
-          <div class="tool-group"><span>HYDROLOGICAL MODELLING</span><div class="tool-chips"><b>LSTM sequence modelling</b><b>Transfer learning</b><b>HEC-HMS</b><b>HEC-RAS</b></div></div>
-          <div class="tool-group"><span>DATA & GEOSCIENCE</span><div class="tool-chips"><b>ArcGIS</b><b>QGIS</b><b>SWAT extension</b><b>ArcHydro</b><b>Earth observation</b></div></div>
-          <div class="tool-group"><span>RESEARCH METHODS</span><div class="tool-chips"><b>Diffusion models (ongoing)</b><b>Hydrological modelling</b><b>Catchment similarity</b><b>Cross-basin generalisation</b></div></div>
-        </div>
-      </div>
-    </section>
+    <div class="main-content">
 
-    <section class="content-section section-wrap" id="publications">
-      <div class="section-heading"><span class="section-index">06 / PUBLICATIONS</span><h2>Research &<br><em>scholarship.</em></h2></div>
-      <p class="section-intro">Selected journal articles and a conference paper from my academic CV.</p>
-      <div class="publication-list">
-        <article class="publication"><div class="pub-type">JOURNAL ARTICLE</div><div><h3>Assessing the transferability of LSTM-based streamflow models under varying source basin diversity and target data availability (Mangla Basin, Pakistan)</h3><p>Adnan, M., Ouyang, W., Ye, L., Khan, M. A., Chai, Y., &amp; Ma, H. · Journal of Hydrology: Regional Studies, 64, 103329 (2026).</p><a href="https://doi.org/10.1016/j.ejrh.2026.103329" target="_blank" rel="noopener">View DOI ↗</a></div><span class="pub-year">2026</span></article>
-        <article class="publication"><div class="pub-type">JOURNAL ARTICLE</div><div><h3>Analyzing the Impact of High-Frequency Noise on Hydrological Runoff Modeling: A Frequency-Based Framework for Data Uncertainty Assessment</h3><p>Liu, T., Ouyang, W., Adnan, M., &amp; Zhang, C. · Water, 18(2), 195 (2026).</p><a href="https://doi.org/10.3390/w18020195" target="_blank" rel="noopener">View DOI ↗</a></div><span class="pub-year">2026</span></article>
-        <article class="publication"><div class="pub-type">JOURNAL ARTICLE</div><div><h3>Rainfall Runoff Analysis and Sustainable Soil Bed Optimization Engineering Process: Application of an Advanced Decision-Making Technique</h3><p>Hanif, M. H., Adnan, M., et al. · Symmetry, 11(10), 1224 (2019).</p><a href="https://doi.org/10.3390/sym11101224" target="_blank" rel="noopener">View DOI ↗</a></div><span class="pub-year">2019</span></article>
-        <article class="publication"><div class="pub-type">JOURNAL ARTICLE</div><div><h3>Dynamics of Water Quality: Impact Assessment Process for Water Resource Management</h3><p>Bhatti, E.-u.-H., Khan, M. M., Shah, S. A. R., Raza, S. S., Shoaib, M., &amp; Adnan, M. · Processes, 7(2), 102 (2019).</p><a href="https://doi.org/10.3390/pr7020102" target="_blank" rel="noopener">View DOI ↗</a></div><span class="pub-year">2019</span></article>
-        <article class="publication"><div class="pub-type">JOURNAL ARTICLE</div><div><h3>Impact Analysis of Water Quality on the Development of Construction Materials</h3><p>Farid, H., Mansoor, M. S., Shah, S. A. R., Khan, N. M., Shabbir, R. M. F., Adnan, M., et al. · Processes, 7(9), 579 (2019).</p><a href="https://doi.org/10.3390/pr7090579" target="_blank" rel="noopener">View DOI ↗</a></div><span class="pub-year">2019</span></article>
-        <article class="publication"><div class="pub-type">CONFERENCE PAPER</div><div><h3>Impact of Aggregate Geology on Road Construction: A Marshall Test Based Stability Analysis</h3><p>Conference paper (2019). Further bibliographic details can be added when confirmed.</p></div><span class="pub-year">2019</span></article>
-      </div>
-      <p class="tiny-note">Publication details are transcribed from the supplied academic CV. Full author lists are available in the downloadable CV.</p>
-    </section>
+      <!--
+        - #NAVBAR
+      -->
 
-    <section class="cv-section" id="cv">
-      <div class="section-wrap cv-grid">
-        <div><span class="section-index">07 / ACADEMIC PROFILE</span><h2>Academic<br><em>journey.</em></h2><p>Education, professional experience and doctoral research, based on my academic CV.</p><a class="button button-dark cv-download" href="assets/Muhammad_Adnan_Academic_CV.pdf" download>Download academic CV <span>↓</span></a></div>
-        <div class="timeline">
-          <div class="timeline-item"><span class="timeline-date">SEPTEMBER 2024 — PRESENT</span><h3>PhD Researcher</h3><strong>Dalian University of Technology (DUT), China</strong><p>PhD School of Hydraulics Engineering.</p><p>Research: deep learning for streamflow prediction and transfer learning across catchments.</p></div>
-          <div class="timeline-item"><span class="timeline-date">OCTOBER 2017 — PRESENT · CURRENTLY ON LEAVE</span><h3>Lecturer, Civil Engineering Department</h3><strong>Pakistan Institute of Engineering and Technology, Multan, Pakistan</strong><p>Teaching engineering drawing, surveying, fluid mechanics, hydraulic engineering, water-resources and irrigation engineering; supervising and supporting final-year civil-engineering projects.</p></div>
-          <div class="timeline-item"><span class="timeline-date">JUNE 2015 — DECEMBER 2015</span><h3>Site Engineer</h3><strong>Rehmat Ali and Brothers, Haripur, Pakistan</strong><p>Monitored construction-site activities and checked work quality.</p></div>
-          <div class="timeline-item"><span class="timeline-date">2013 — 2017</span><h3>MSc, Water Resources Engineering and Management</h3><strong>National University of Sciences and Technology (NUST), Pakistan</strong><p>CGPA: 3.25/4.00 · Thesis: Urban flood modelling using a 1-D coupled network: a case study of Nîmes, France.</p></div>
-          <div class="timeline-item"><span class="timeline-date">2005 — 2011</span><h3>BSc, Civil Engineering</h3><strong>Bahauddin Zakariya University, Pakistan</strong><p>73% · Thesis: Study of modern types of irrigation techniques.</p></div>
-        </div>
-      </div>
-    </section>
+      <nav class="navbar" aria-label="Sections">
 
-    <section class="collab-section">
-      <div class="section-wrap collab-inner"><span class="section-index">08 / COLLABORATION</span><h2>Interested in research<br>that connects <em>water & AI?</em></h2><p>I welcome academic discussions, research collaborations and opportunities for international research visits in hydrology, water resources and machine learning.</p><a class="button button-light" href="#contact">Let's connect <span>↗</span></a></div>
-      <div class="collab-orbit orbit-one"></div><div class="collab-orbit orbit-two"></div>
-    </section>
+        <ul class="navbar-list" role="tablist">
 
-    <section class="contact-section section-wrap" id="contact">
-      <div class="section-heading"><span class="section-index">09 / CONTACT</span><h2>Start a<br><em>conversation.</em></h2></div>
-      <div class="contact-grid"><p>For research collaboration, academic exchange or questions about my work, please get in touch. Academic email: <a href="mailto:engr.adnan18@gmail.com">engr.adnan18@gmail.com</a>.</p><div class="contact-links" id="contact-links"><a data-contact="email" href="mailto:">Email <span>↗</span></a><a data-contact="scholar" href="#" target="_blank" rel="noopener">Google Scholar <span>↗</span></a><a data-contact="orcid" href="#" target="_blank" rel="noopener">ORCID <span>↗</span></a><a data-contact="github" href="#" target="_blank" rel="noopener">GitHub <span>↗</span></a><a data-contact="linkedin" href="#" target="_blank" rel="noopener">LinkedIn <span>↗</span></a></div></div>
-    </section>
+          <li class="navbar-item">
+            <button class="navbar-link active" data-nav-link role="tab" aria-selected="true">About</button>
+          </li>
+
+          <li class="navbar-item">
+            <button class="navbar-link" data-nav-link role="tab" aria-selected="false">Skills</button>
+          </li>
+
+          <li class="navbar-item">
+            <button class="navbar-link" data-nav-link role="tab" aria-selected="false">Portfolio</button>
+          </li>
+
+          <li class="navbar-item">
+            <button class="navbar-link" data-nav-link role="tab" aria-selected="false">Publications</button>
+          </li>
+
+          <li class="navbar-item">
+            <button class="navbar-link" data-nav-link role="tab" aria-selected="false">Resume</button>
+          </li>
+
+        </ul>
+
+      </nav>
+
+      <!--
+        - #ABOUT
+      -->
+
+      <article class="about  active" data-page="about">
+
+        <header>
+          <h2 class="h2 article-title">About me</h2>
+        </header>
+
+        <section class="about-text">
+          <p>
+            Hey, thanks for stopping by! My name is Adnan.
+          </p>
+          <p>
+            I'm a PhD researcher at Dalian University of Technology (DUT), China, in the PhD School of Hydraulics
+            Engineering. My doctoral work focuses on data-driven rainfall–runoff modelling and catchment-scale
+            streamflow prediction, with particular interest in transfer learning, cross-catchment generalisation and
+            prediction in data-limited basins.
+          </p>
+          <p>
+            Before starting my PhD, I worked as a lecturer in the Civil Engineering Department at the Pakistan
+            Institute of Engineering and Technology, Multan. I value methods that are scientifically meaningful and
+            appropriately simple. Rather than adding complexity for its own sake, I am interested in connecting
+            machine-learning methods with the physical and statistical information already available about river
+            basins.
+          </p>
+          <p>
+            Here you can see a little bit more about what I'm interested in and what I'm up to. I welcome academic
+            discussions, research collaborations and opportunities for international research visits in hydrology,
+            water resources and machine learning — if anything here sparks your interest, don't hesitate to reach out.
+          </p>
+        </section>
+
+        <!--
+          - service / research interests
+        -->
+
+        <section class="service">
+
+          <h3 class="h3 service-title">Areas of research interest</h3>
+
+          <ul class="service-list">
+
+            <li class="service-item">
+
+              <div class="service-icon-box">
+                <ion-icon name="water-outline" aria-hidden="true"></ion-icon>
+              </div>
+
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Deep learning for hydrology</h4>
+
+                <p class="service-item-text">
+                  Rainfall–runoff modelling and streamflow prediction using sequence-learning approaches, including
+                  LSTM and encoder–decoder architectures.
+                </p>
+              </div>
+
+            </li>
+
+            <li class="service-item">
+
+              <div class="service-icon-box">
+                <ion-icon name="git-compare-outline" aria-hidden="true"></ion-icon>
+              </div>
+
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Transfer learning across catchments</h4>
+
+                <p class="service-item-text">
+                  Understanding how models trained in source basins can support prediction in target basins, and how
+                  catchment similarity can guide knowledge transfer.
+                </p>
+              </div>
+
+            </li>
+
+            <li class="service-item">
+
+              <div class="service-icon-box">
+                <ion-icon name="analytics-outline" aria-hidden="true"></ion-icon>
+              </div>
+
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Catchment similarity &amp; generalisation</h4>
+
+                <p class="service-item-text">
+                  Hydrological signatures, climate and physiographic attributes, and learned representations that
+                  describe relationships between river basins.
+                </p>
+              </div>
+
+            </li>
+
+            <li class="service-item">
+
+              <div class="service-icon-box">
+                <ion-icon name="sparkles-outline" aria-hidden="true"></ion-icon>
+              </div>
+
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Emerging AI methods</h4>
+
+                <p class="service-item-text">
+                  Diffusion-based and other machine-learning approaches for hydrological prediction, with attention
+                  to how hydrological knowledge can inform model learning.
+                </p>
+              </div>
+
+            </li>
+
+          </ul>
+
+        </section>
+
+        <!--
+          - affiliations
+        -->
+
+        <section class="affiliations">
+
+          <h3 class="h4 affiliations-title">Affiliations</h3>
+
+          <ul class="affiliations-list">
+            <li class="affiliation">Dalian University of Technology</li>
+            <li class="affiliation">NUST, Pakistan</li>
+            <li class="affiliation">Bahauddin Zakariya University</li>
+            <li class="affiliation">Pakistan Institute of Engineering and Technology</li>
+          </ul>
+
+        </section>
+
+      </article>
+
+      <!--
+        - #SKILLS
+      -->
+
+      <article class="skills" data-page="skills">
+
+        <header>
+          <h2 class="h2 article-title">Skills</h2>
+        </header>
+
+        <section class="skills">
+
+          <h3 class="h3 skills-title">Programming &amp; machine learning</h3>
+
+          <ul class="skills-list">
+
+            <li class="skills-item">
+
+              <div class="skills-icon-box">
+                <ion-icon name="code-slash-outline" aria-hidden="true"></ion-icon>
+              </div>
+
+              <div class="skills-content-box">
+                <h4 class="h4 skills-item-title">Python</h4>
+
+                <p class="skills-item-text">
+                  Data analysis, visualization, LSTM sequence modelling and PyTorch workflows.
+                </p>
+              </div>
+
+            </li>
+
+            <li class="skills-item">
+
+              <div class="skills-icon-box">
+                <ion-icon name="stats-chart-outline" aria-hidden="true"></ion-icon>
+              </div>
+
+              <div class="skills-content-box">
+                <h4 class="h4 skills-item-title">R</h4>
+
+                <p class="skills-item-text">
+                  Statistical analysis and data workflows.
+                </p>
+              </div>
+
+            </li>
+
+            <li class="skills-item">
+
+              <div class="skills-icon-box">
+                <ion-icon name="calculator-outline" aria-hidden="true"></ion-icon>
+              </div>
+
+              <div class="skills-content-box">
+                <h4 class="h4 skills-item-title">MATLAB (basic)</h4>
+
+                <p class="skills-item-text">
+                  Numerical analysis and computation.
+                </p>
+              </div>
+
+            </li>
+
+          </ul>
+
+        </section>
+
+        <section class="skills">
+
+          <h3 class="h3 skills-title">Hydrological modelling</h3>
+
+          <ul class="skills-list">
+
+            <li class="skills-item">
+
+              <div class="skills-icon-box">
+                <ion-icon name="pulse-outline" aria-hidden="true"></ion-icon>
+              </div>
+
+              <div class="skills-content-box">
+                <h4 class="h4 skills-item-title">LSTM sequence modelling</h4>
+
+                <p class="skills-item-text">
+                  Rainfall–runoff modelling and streamflow prediction.
+                </p>
+              </div>
+
+            </li>
+
+            <li class="skills-item">
+
+              <div class="skills-icon-box">
+                <ion-icon name="git-compare-outline" aria-hidden="true"></ion-icon>
+              </div>
+
+              <div class="skills-content-box">
+                <h4 class="h4 skills-item-title">Transfer learning</h4>
+
+                <p class="skills-item-text">
+                  Source-to-target basin knowledge transfer and fine-tuning strategies.
+                </p>
+              </div>
+
+            </li>
+
+            <li class="skills-item">
+
+              <div class="skills-icon-box">
+                <ion-icon name="rainy-outline" aria-hidden="true"></ion-icon>
+              </div>
+
+              <div class="skills-content-box">
+                <h4 class="h4 skills-item-title">HEC-HMS</h4>
+
+                <p class="skills-item-text">
+                  Event-based hydrological modelling.
+                </p>
+              </div>
+
+            </li>
+
+            <li class="skills-item">
+
+              <div class="skills-icon-box">
+                <ion-icon name="analytics-outline" aria-hidden="true"></ion-icon>
+              </div>
+
+              <div class="skills-content-box">
+                <h4 class="h4 skills-item-title">HEC-RAS</h4>
+
+                <p class="skills-item-text">
+                  Hydraulic modelling and river analysis.
+                </p>
+              </div>
+
+            </li>
+
+          </ul>
+
+        </section>
+
+        <section class="skills">
+
+          <h3 class="h3 skills-title">Data &amp; geoscience</h3>
+
+          <ul class="skills-list">
+
+            <li class="skills-item">
+
+              <div class="skills-icon-box">
+                <ion-icon name="map-outline" aria-hidden="true"></ion-icon>
+              </div>
+
+              <div class="skills-content-box">
+                <h4 class="h4 skills-item-title">ArcGIS</h4>
+
+                <p class="skills-item-text">
+                  Spatial analysis, mapping and geodatabase work.
+                </p>
+              </div>
+
+            </li>
+
+            <li class="skills-item">
+
+              <div class="skills-icon-box">
+                <ion-icon name="layers-outline" aria-hidden="true"></ion-icon>
+              </div>
+
+              <div class="skills-content-box">
+                <h4 class="h4 skills-item-title">QGIS</h4>
+
+                <p class="skills-item-text">
+                  Open-source GIS analysis and cartography.
+                </p>
+              </div>
+
+            </li>
+
+            <li class="skills-item">
+
+              <div class="skills-icon-box">
+                <ion-icon name="earth-outline" aria-hidden="true"></ion-icon>
+              </div>
+
+              <div class="skills-content-box">
+                <h4 class="h4 skills-item-title">SWAT extension</h4>
+
+                <p class="skills-item-text">
+                  Catchment-scale hydrological modelling.
+                </p>
+              </div>
+
+            </li>
+
+            <li class="skills-item">
+
+              <div class="skills-icon-box">
+                <ion-icon name="water-outline" aria-hidden="true"></ion-icon>
+              </div>
+
+              <div class="skills-content-box">
+                <h4 class="h4 skills-item-title">ArcHydro</h4>
+
+                <p class="skills-item-text">
+                  Hydrologic and terrain analysis.
+                </p>
+              </div>
+
+            </li>
+
+            <li class="skills-item">
+
+              <div class="skills-icon-box">
+                <ion-icon name="globe-outline" aria-hidden="true"></ion-icon>
+              </div>
+
+              <div class="skills-content-box">
+                <h4 class="h4 skills-item-title">Earth observation</h4>
+
+                <p class="skills-item-text">
+                  Meteorological and geospatial data for hydrological modelling.
+                </p>
+              </div>
+
+            </li>
+
+          </ul>
+
+        </section>
+
+        <section class="skills">
+
+          <h3 class="h3 skills-title">Research methods</h3>
+
+          <ul class="skills-list">
+
+            <li class="skills-item">
+
+              <div class="skills-icon-box">
+                <ion-icon name="flask-outline" aria-hidden="true"></ion-icon>
+              </div>
+
+              <div class="skills-content-box">
+                <h4 class="h4 skills-item-title">Hydrological modelling</h4>
+
+                <p class="skills-item-text">
+                  Conceptual and data-driven rainfall–runoff models.
+                </p>
+              </div>
+
+            </li>
+
+            <li class="skills-item">
+
+              <div class="skills-icon-box">
+                <ion-icon name="git-network-outline" aria-hidden="true"></ion-icon>
+              </div>
+
+              <div class="skills-content-box">
+                <h4 class="h4 skills-item-title">Catchment similarity</h4>
+
+                <p class="skills-item-text">
+                  Hydrological signatures, basin attributes and similarity analysis.
+                </p>
+              </div>
+
+            </li>
+
+            <li class="skills-item">
+
+              <div class="skills-icon-box">
+                <ion-icon name="swap-horizontal-outline" aria-hidden="true"></ion-icon>
+              </div>
+
+              <div class="skills-content-box">
+                <h4 class="h4 skills-item-title">Cross-basin generalisation</h4>
+
+                <p class="skills-item-text">
+                  Transferability and uncertainty of learned models across catchments.
+                </p>
+              </div>
+
+            </li>
+
+            <li class="skills-item">
+
+              <div class="skills-icon-box">
+                <ion-icon name="sparkles-outline" aria-hidden="true"></ion-icon>
+              </div>
+
+              <div class="skills-content-box">
+                <h4 class="h4 skills-item-title">Diffusion models</h4>
+
+                <p class="skills-item-text">
+                  Ongoing exploration of generative approaches for hydrological prediction.
+                </p>
+              </div>
+
+            </li>
+
+          </ul>
+
+        </section>
+
+      </article>
+
+      <!--
+        - #PORTFOLIO
+      -->
+
+      <article class="portfolio" data-page="portfolio">
+
+        <header>
+          <h2 class="h2 article-title">Portfolio</h2>
+        </header>
+
+        <p class="portfolio-intro">
+          A selection of research directions and technical work. These descriptions are intentionally high-level;
+          project-specific results and code can be added when ready for public release.
+        </p>
+
+        <ul class="project-list">
+
+          <li class="project-item active">
+
+            <div class="project-media">
+              <figure class="project-img">
+                <img src="assets/images/project-rainfall-runoff.svg" alt="Abstract illustration of rainfall becoming a streamflow hydrograph" width="600" height="420" loading="lazy">
+              </figure>
+            </div>
+
+            <h3 class="project-title">Deep learning for rainfall–runoff modelling</h3>
+
+            <p class="project-category">NeuralHydrology · TorchHydro · LSTM</p>
+
+            <p class="project-text">
+              Reproducing and evaluating sequence-based hydrological models for mapping meteorological forcings to
+              observed discharge, with attention to reproducibility and model performance.
+            </p>
+
+          </li>
+
+          <li class="project-item active">
+
+            <div class="project-media">
+              <figure class="project-img">
+                <img src="assets/images/project-transfer-learning.svg" alt="Abstract illustration of knowledge transferring between two river basins" width="600" height="420" loading="lazy">
+              </figure>
+            </div>
+
+            <h3 class="project-title">Transfer learning between source and target basins</h3>
+
+            <p class="project-category">Transfer learning · CAMELS-US · NSE</p>
+
+            <p class="project-text">
+              Investigating how pretraining, target-basin data and basin selection affect streamflow prediction in
+              ungauged or data-limited catchments.
+            </p>
+
+          </li>
+
+          <li class="project-item active">
+
+            <div class="project-media">
+              <figure class="project-img">
+                <img src="assets/images/project-similarity.svg" alt="Abstract illustration of catchment similarity as clusters of connected nodes" width="600" height="420" loading="lazy">
+              </figure>
+            </div>
+
+            <h3 class="project-title">Catchment similarity for knowledge transfer</h3>
+
+            <p class="project-category">Hydrological signatures · Clustering · Similarity</p>
+
+            <p class="project-text">
+              Exploring hydrological signatures, climate and physiographic attributes, and learned representations
+              to characterize relationships between catchments and inform transfer strategies.
+            </p>
+
+          </li>
+
+          <li class="project-item active">
+
+            <div class="project-media">
+              <figure class="project-img">
+                <img src="assets/images/project-diffusion.svg" alt="Abstract illustration of diffusion models turning noise into a hydrological prediction" width="600" height="420" loading="lazy">
+              </figure>
+            </div>
+
+            <h3 class="project-title">Diffusion models for hydrological prediction</h3>
+
+            <p class="project-category">Diffusion models · PyTorch · Model transfer</p>
+
+            <p class="project-text">
+              Assessing diffusion-based modelling and transfer-learning strategies, including the challenge of
+              adapting learned representations to hydrological prediction tasks.
+            </p>
+
+          </li>
+
+        </ul>
+
+      </article>
+
+      <!--
+        - #PUBLICATIONS
+      -->
+
+      <article class="publications" data-page="publications">
+
+        <header>
+          <h2 class="h2 article-title">Publications</h2>
+        </header>
+
+        <p class="publications-intro">
+          Selected journal articles and a conference paper from my academic CV.
+        </p>
+
+        <ul class="publication-list">
+
+          <li class="publication-item">
+
+            <div class="publication-meta">
+              <span class="publication-type">Journal article</span>
+              <span class="publication-year">2026</span>
+            </div>
+
+            <h3 class="h4 publication-title">
+              Assessing the transferability of LSTM-based streamflow models under varying source basin diversity and
+              target data availability (Mangla Basin, Pakistan)
+            </h3>
+
+            <p class="publication-authors">
+              Adnan, M., Ouyang, W., Ye, L., Khan, M. A., Chai, Y., &amp; Ma, H. · Journal of Hydrology: Regional
+              Studies, 64, 103329.
+            </p>
+
+            <a class="publication-link" href="https://doi.org/10.1016/j.ejrh.2026.103329" target="_blank" rel="noopener">
+              View DOI <ion-icon name="open-outline"></ion-icon>
+            </a>
+
+          </li>
+
+          <li class="publication-item">
+
+            <div class="publication-meta">
+              <span class="publication-type">Journal article</span>
+              <span class="publication-year">2026</span>
+            </div>
+
+            <h3 class="h4 publication-title">
+              Analyzing the impact of high-frequency noise on hydrological runoff modeling: a frequency-based
+              framework for data uncertainty assessment
+            </h3>
+
+            <p class="publication-authors">
+              Liu, T., Ouyang, W., Adnan, M., &amp; Zhang, C. · Water, 18(2), 195.
+            </p>
+
+            <a class="publication-link" href="https://doi.org/10.3390/w18020195" target="_blank" rel="noopener">
+              View DOI <ion-icon name="open-outline"></ion-icon>
+            </a>
+
+          </li>
+
+          <li class="publication-item">
+
+            <div class="publication-meta">
+              <span class="publication-type">Journal article</span>
+              <span class="publication-year">2019</span>
+            </div>
+
+            <h3 class="h4 publication-title">
+              Rainfall runoff analysis and sustainable soil bed optimization engineering process: application of an
+              advanced decision-making technique
+            </h3>
+
+            <p class="publication-authors">
+              Hanif, M. H., Adnan, M., et al. · Symmetry, 11(10), 1224.
+            </p>
+
+            <a class="publication-link" href="https://doi.org/10.3390/sym11101224" target="_blank" rel="noopener">
+              View DOI <ion-icon name="open-outline"></ion-icon>
+            </a>
+
+          </li>
+
+          <li class="publication-item">
+
+            <div class="publication-meta">
+              <span class="publication-type">Journal article</span>
+              <span class="publication-year">2019</span>
+            </div>
+
+            <h3 class="h4 publication-title">
+              Dynamics of water quality: impact assessment process for water resource management
+            </h3>
+
+            <p class="publication-authors">
+              Bhatti, E.-u.-H., Khan, M. M., Shah, S. A. R., Raza, S. S., Shoaib, M., &amp; Adnan, M. · Processes,
+              7(2), 102.
+            </p>
+
+            <a class="publication-link" href="https://doi.org/10.3390/pr7020102" target="_blank" rel="noopener">
+              View DOI <ion-icon name="open-outline"></ion-icon>
+            </a>
+
+          </li>
+
+          <li class="publication-item">
+
+            <div class="publication-meta">
+              <span class="publication-type">Journal article</span>
+              <span class="publication-year">2019</span>
+            </div>
+
+            <h3 class="h4 publication-title">
+              Impact analysis of water quality on the development of construction materials
+            </h3>
+
+            <p class="publication-authors">
+              Farid, H., Mansoor, M. S., Shah, S. A. R., Khan, N. M., Shabbir, R. M. F., Adnan, M., et al. ·
+              Processes, 7(9), 579.
+            </p>
+
+            <a class="publication-link" href="https://doi.org/10.3390/pr7090579" target="_blank" rel="noopener">
+              View DOI <ion-icon name="open-outline"></ion-icon>
+            </a>
+
+          </li>
+
+          <li class="publication-item">
+
+            <div class="publication-meta">
+              <span class="publication-type">Conference paper</span>
+              <span class="publication-year">2019</span>
+            </div>
+
+            <h3 class="h4 publication-title">
+              Impact of aggregate geology on road construction: a Marshall test based stability analysis
+            </h3>
+
+            <p class="publication-authors">
+              Conference paper (2019). Further bibliographic details can be added when confirmed.
+            </p>
+
+          </li>
+
+
+        </ul>
+
+        <p class="publication-note">
+          Publication details are transcribed from the supplied academic CV. Full author lists are available in the
+          downloadable CV.
+        </p>
+
+      </article>
+
+      <!--
+        - #RESUME
+      -->
+
+      <article class="resume" data-page="resume">
+
+        <header>
+          <h2 class="h2 article-title">Resume</h2>
+        </header>
+
+        <section class="timeline">
+
+          <div class="title-wrapper">
+            <div class="icon-box">
+              <ion-icon name="book-outline"></ion-icon>
+            </div>
+
+            <h3 class="h3">Education</h3>
+          </div>
+
+          <ol class="timeline-list">
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">PhD Researcher</h4>
+
+              <h5 class="h5 timeline-item-subtitle">Dalian University of Technology, China</h5>
+
+              <span>September 2024 — Present</span>
+
+              <p class="timeline-text">
+                PhD School of Hydraulics Engineering. Research: deep learning for streamflow prediction and transfer
+                learning across catchments.
+              </p>
+
+            </li>
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">MSc, Water Resources Engineering and Management</h4>
+
+              <h5 class="h5 timeline-item-subtitle">National University of Sciences and Technology (NUST), Pakistan</h5>
+
+              <span>2013 — 2017</span>
+
+              <p class="timeline-text">
+                CGPA: 3.25/4.00 · Thesis: Urban flood modelling using a 1-D coupled network: a case study of Nîmes,
+                France.
+              </p>
+
+            </li>
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">BSc, Civil Engineering</h4>
+
+              <h5 class="h5 timeline-item-subtitle">Bahauddin Zakariya University, Pakistan</h5>
+
+              <span>2005 — 2011</span>
+
+              <p class="timeline-text">
+                73% · Thesis: Study of modern types of irrigation techniques.
+              </p>
+
+            </li>
+
+          </ol>
+
+        </section>
+
+        <section class="timeline">
+
+          <div class="title-wrapper">
+            <div class="icon-box">
+              <ion-icon name="briefcase-outline"></ion-icon>
+            </div>
+
+            <h3 class="h3">Experience</h3>
+          </div>
+
+          <ol class="timeline-list">
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">Lecturer, Civil Engineering Department</h4>
+
+              <h5 class="h5 timeline-item-subtitle">Pakistan Institute of Engineering and Technology, Multan</h5>
+
+              <span>October 2017 — Present · Currently on leave</span>
+
+              <p class="timeline-text">
+                Teaching engineering drawing, surveying, fluid mechanics, hydraulic engineering, water-resources and
+                irrigation engineering; supervising and supporting final-year civil-engineering projects.
+              </p>
+
+            </li>
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">Site Engineer</h4>
+
+              <h5 class="h5 timeline-item-subtitle">Rehmat Ali and Brothers, Haripur, Pakistan</h5>
+
+              <span>June 2015 — December 2015</span>
+
+              <p class="timeline-text">
+                Monitored construction-site activities and checked work quality.
+              </p>
+
+            </li>
+
+          </ol>
+
+        </section>
+
+        <a class="cv-download" href="assets/Muhammad_Adnan_Academic_CV.pdf" data-contact="cv" download>
+          <ion-icon name="download-outline"></ion-icon>
+          <span>Download academic CV</span>
+        </a>
+
+      </article>
+
+    </div>
+
   </main>
 
-  <footer class="site-footer"><div class="section-wrap footer-inner"><a class="brand" href="#top"><span class="brand-mark">A.</span><span>ADNAN <small>RESEARCH PORTFOLIO</small></span></a><span>Hydrology × Artificial Intelligence</span><span>© <span id="year"></span> Adnan</span></div></footer>
+  <script src="config.js"></script>
+  <script src="assets/js/script.js"></script>
+  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+
 </body>
+
 </html>
