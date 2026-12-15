@@ -87,7 +87,7 @@ document.querySelectorAll('[data-contact]').forEach(link => {
 
   if (key === 'cv') {
     link.setAttribute('download', '');
-  } else if (key !== 'email') {
+  } else if (url.startsWith('http')) {
     link.target = '_blank';
     link.rel = 'noopener';
   }
