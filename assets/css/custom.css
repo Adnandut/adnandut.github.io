@@ -20,7 +20,7 @@ figure.avatar-box img {
 .contact-info { min-width: 0; }
 
 .contact-info .contact-link {
-  overflow-wrap: anywhere;
+  overflow-wrap: normal;
   line-height: 1.45;
 }
 

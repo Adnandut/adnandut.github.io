@@ -3,6 +3,7 @@
 
 window.SITE_CONFIG = {
   email: "engr.adnan18@gmail.com",
+  emailUniversity: "muhammadadnan@mail.dlut.edu.cn",
   institutionUrl: "https://www.dlut.edu.cn/",
   cvFile: "assets/Muhammad_Adnan_Academic_CV.pdf",
   scholar: "",

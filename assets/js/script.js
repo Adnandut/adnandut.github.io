@@ -57,6 +57,7 @@ const config = window.SITE_CONFIG || {};
 
 const contactTargets = {
   email: config.email ? `mailto:${config.email}` : '',
+  emailUniversity: config.emailUniversity ? `mailto:${config.emailUniversity}` : '',
   institution: config.institutionUrl || '',
   cv: config.cvFile || '',
   scholar: config.scholar || '',

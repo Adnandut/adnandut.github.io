@@ -15,7 +15,7 @@ recoloured for a Hydrology × Artificial Intelligence identity.
 - `assets/css/style.css` — layout and responsive rules
 - `assets/css/custom.css` — site-specific details and accessibility overrides
 - `assets/js/script.js` — tab navigation, sidebar toggle and contact-link setup
-- `config.js` — email, institution, CV path and social links
+- `config.js` — personal/university email, institution, CV path and social links
 - `assets/images/` — SVG avatar, favicon and four project covers
 - `assets/Muhammad_Adnan_Academic_CV.pdf` — downloadable CV
 
