@@ -59,7 +59,6 @@ const contactTargets = {
   email: config.email ? `mailto:${config.email}` : '',
   emailUniversity: config.emailUniversity ? `mailto:${config.emailUniversity}` : '',
   institution: config.institutionUrl || '',
-  cv: config.cvFile || '',
   scholar: config.scholar || '',
   orcid: config.orcid || '',
   github: config.github || '',
@@ -85,9 +84,7 @@ document.querySelectorAll('[data-contact]').forEach(link => {
 
   link.href = url;
 
-  if (key === 'cv') {
-    link.setAttribute('download', '');
-  } else if (url.startsWith('http')) {
+  if (url.startsWith('http')) {
     link.target = '_blank';
     link.rel = 'noopener';
   }

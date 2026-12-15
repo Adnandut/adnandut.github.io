@@ -15,21 +15,18 @@ recoloured in a water-blue palette for a Hydrology × Artificial Intelligence id
 - `assets/css/style.css` — layout and responsive rules
 - `assets/css/custom.css` — site-specific details and accessibility overrides
 - `assets/js/script.js` — tab navigation, sidebar toggle and contact-link setup
-- `config.js` — personal/university email, institution, CV path and social links
-- `assets/images/` — SVG avatar, favicon and four project covers
-- `assets/Muhammad_Adnan_Academic_CV.pdf` — downloadable CV
+- `config.js` — personal/university email, institution and social links
+- `assets/images/` — SVG avatar, favicon, project covers and publication figures
 
 ## Personalise before publishing
 1. Open `config.js` and add verified URLs for Google Scholar, ORCID, GitHub and LinkedIn.
    Empty values are hidden automatically, so the sidebar never shows dead links.
 2. Replace the name/role text in `index.html` if the display name should change.
 3. Verify the publication titles, author order, journal details and years in the
-   Publications tab against the CV.
-4. Replace `assets/Muhammad_Adnan_Academic_CV.pdf` whenever the CV is updated, then update
-   `cvFile` in `config.js` if the filename changes.
-5. To use a photo instead of the generated `assets/images/avatar.svg`, add the image under
+   Publications tab against the published records.
+4. To use a photo instead of the generated `assets/images/avatar.svg`, add the image under
    `assets/images/` and update the avatar `<img src="...">` in `index.html`.
-6. To add a Blog tab later: add a navbar button, then a new
+5. To add a Blog tab later: add a navbar button, then a new
    `<article class="blog" data-page="blog">` block, and include `blog` in
    `assets/css/style.css` if extra styling is needed.
 
@@ -46,4 +43,5 @@ GitHub Pages serves static HTML, CSS and JavaScript — no backend or paid hosti
 - The tab navigation and contact links require JavaScript; without it, the About tab is still visible.
 - Ionicons and Google Fonts load from public CDNs. The page still works without them, but icons and Poppins will fall back to system defaults.
 - No fabricated blog posts or project links are included. Add real URLs to `index.html` when they are public.
+- The downloadable CV was removed from the site. To restore one later, add a PDF under `assets/` and link it from `index.html`.
 
