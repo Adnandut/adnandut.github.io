@@ -1,32 +1,32 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" width="600" height="420" role="img" aria-label="Abstract illustration of rainfall being modelled into a streamflow hydrograph">
   <defs>
     <linearGradient id="rrBg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#152a22"/>
-      <stop offset="1" stop-color="#0a1310"/>
+      <stop offset="0" stop-color="#0e2635"/>
+      <stop offset="1" stop-color="#06121a"/>
     </linearGradient>
     <linearGradient id="rrLine" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#9dc8bc"/>
-      <stop offset="1" stop-color="#4f8f83"/>
+      <stop offset="0" stop-color="#9fd4e8"/>
+      <stop offset="1" stop-color="#3f8fba"/>
     </linearGradient>
     <linearGradient id="rrFill" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#7fb5a7" stop-opacity="0.22"/>
-      <stop offset="1" stop-color="#7fb5a7" stop-opacity="0"/>
+      <stop offset="0" stop-color="#7fb5c7" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#7fb5c7" stop-opacity="0"/>
     </linearGradient>
     <pattern id="rrGrid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M40 0H0V40" fill="none" stroke="#1e3a32" stroke-width="1"/>
+      <path d="M40 0H0V40" fill="none" stroke="#1a3446" stroke-width="1"/>
     </pattern>
   </defs>
 
   <rect width="600" height="420" fill="url(#rrBg)"/>
   <rect width="600" height="420" fill="url(#rrGrid)" opacity="0.65"/>
 
-  <g stroke="#8fb9ad" stroke-width="2.2" stroke-linecap="round" opacity="0.75">
+  <g stroke="#8fb9c7" stroke-width="2.2" stroke-linecap="round" opacity="0.75">
     <path d="M62 60 L46 96"/><path d="M96 54 L80 90"/><path d="M130 64 L114 100"/>
     <path d="M164 52 L148 88"/><path d="M198 62 L182 98"/><path d="M232 56 L216 92"/>
     <path d="M266 66 L250 102"/><path d="M300 54 L284 90"/>
   </g>
 
-  <g fill="none" stroke="#2f574c" stroke-width="1.2" opacity="0.55">
+  <g fill="none" stroke="#2a5368" stroke-width="1.2" opacity="0.55">
     <path d="M-20 300 C60 268 120 286 168 320 S280 366 360 330"/>
     <path d="M-20 324 C60 292 124 310 170 344 S282 390 360 354"/>
     <path d="M300 372 C382 340 448 352 500 372 S570 396 630 380"/>
@@ -38,11 +38,11 @@
   <path d="M36 286 C82 284 108 278 138 258 C168 238 178 196 204 190 C236 182 252 232 282 234 C314 236 322 200 350 198 C382 196 396 242 430 248 C464 254 486 238 516 240 C548 242 566 252 584 250"
         fill="none" stroke="url(#rrLine)" stroke-width="4" stroke-linecap="round"/>
 
-  <line x1="36" y1="340" x2="584" y2="340" stroke="#3a6a5d" stroke-width="1.2" stroke-dasharray="4 6"/>
-  <circle cx="204" cy="190" r="6" fill="#d7a86e" stroke="#0a1310" stroke-width="2.5"/>
-  <circle cx="350" cy="198" r="6" fill="#d7a86e" stroke="#0a1310" stroke-width="2.5"/>
+  <line x1="36" y1="340" x2="584" y2="340" stroke="#3a6a80" stroke-width="1.2" stroke-dasharray="4 6"/>
+  <circle cx="204" cy="190" r="6" fill="#d7a86e" stroke="#06121a" stroke-width="2.5"/>
+  <circle cx="350" cy="198" r="6" fill="#d7a86e" stroke="#06121a" stroke-width="2.5"/>
 
-  <text x="36" y="40" font-family="Consolas, 'Courier New', monospace" font-size="13" letter-spacing="2.5" fill="#7fa79b">P / 01 — RAINFALL–RUNOFF</text>
+  <text x="36" y="40" font-family="Consolas, 'Courier New', monospace" font-size="13" letter-spacing="2.5" fill="#7fa7b8">P / 01 — RAINFALL–RUNOFF</text>
   <text x="564" y="40" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="13" letter-spacing="2.5" fill="#d7a86e">PRECIPITATION → DISCHARGE</text>
-  <text x="36" y="386" font-family="Consolas, 'Courier New', monospace" font-size="12" letter-spacing="2" fill="#6f938a">LSTM · SEQUENCE MODELLING · CATCHMENT RESPONSE</text>
+  <text x="36" y="386" font-family="Consolas, 'Courier New', monospace" font-size="12" letter-spacing="2" fill="#6f93a5">LSTM · SEQUENCE MODELLING · CATCHMENT RESPONSE</text>
 </svg>

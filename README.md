@@ -2,7 +2,7 @@
 
 A responsive, static academic portfolio in the sidebar + tabbed-article "vCard" format
 (layout adapted from the vCard portfolio template by [@codewithsadee](https://github.com/codewithsadee)),
-recoloured for a Hydrology × Artificial Intelligence identity.
+recoloured in a water-blue palette for a Hydrology × Artificial Intelligence identity.
 
 ## Format at a glance
 - Profile sidebar with avatar, name, role and a collapsible contacts panel (mobile).

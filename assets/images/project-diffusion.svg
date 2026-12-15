@@ -1,19 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" width="600" height="420" role="img" aria-label="Abstract illustration of diffusion models turning noise into a smooth hydrological prediction">
   <defs>
     <linearGradient id="dfBg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#13261f"/>
-      <stop offset="1" stop-color="#0a1310"/>
+      <stop offset="0" stop-color="#0d2331"/>
+      <stop offset="1" stop-color="#06121a"/>
     </linearGradient>
     <linearGradient id="dfNoise" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#6f938a"/>
-      <stop offset="1" stop-color="#9dc8bc"/>
+      <stop offset="0" stop-color="#6f93a5"/>
+      <stop offset="1" stop-color="#9fd4e8"/>
     </linearGradient>
     <linearGradient id="dfCurve" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#4f8f83"/>
-      <stop offset="1" stop-color="#9dc8bc"/>
+      <stop offset="0" stop-color="#3f8fba"/>
+      <stop offset="1" stop-color="#9fd4e8"/>
     </linearGradient>
     <pattern id="dfGrid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M40 0H0V40" fill="none" stroke="#1e3a32" stroke-width="1"/>
+      <path d="M40 0H0V40" fill="none" stroke="#1a3446" stroke-width="1"/>
     </pattern>
   </defs>
 
@@ -38,16 +38,16 @@
   </g>
   <text x="306" y="190" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="11" letter-spacing="2" fill="#d7a86e">DENOISE</text>
 
-  <line x1="278" y1="88" x2="278" y2="352" stroke="#2f574c" stroke-width="1" stroke-dasharray="4 7" opacity="0.8"/>
+  <line x1="278" y1="88" x2="278" y2="352" stroke="#2a5368" stroke-width="1" stroke-dasharray="4 7" opacity="0.8"/>
 
   <path d="M356 286 C384 284 400 272 420 262 C446 250 458 214 480 208 C504 202 518 240 540 246 C554 250 564 246 574 248"
         fill="none" stroke="url(#dfCurve)" stroke-width="4" stroke-linecap="round"/>
   <path d="M356 286 C384 284 400 272 420 262 C446 250 458 214 480 208 C504 202 518 240 540 246 C554 250 564 246 574 248 L574 330 L356 330 Z"
-        fill="#7fb5a7" opacity="0.12"/>
-  <line x1="356" y1="330" x2="574" y2="330" stroke="#3a6a5d" stroke-width="1.1" stroke-dasharray="4 6"/>
-  <circle cx="480" cy="208" r="5.5" fill="#d7a86e" stroke="#0a1310" stroke-width="2.5"/>
+        fill="#7fb5c7" opacity="0.12"/>
+  <line x1="356" y1="330" x2="574" y2="330" stroke="#3a6a80" stroke-width="1.1" stroke-dasharray="4 6"/>
+  <circle cx="480" cy="208" r="5.5" fill="#d7a86e" stroke="#06121a" stroke-width="2.5"/>
 
-  <text x="36" y="40" font-family="Consolas, 'Courier New', monospace" font-size="13" letter-spacing="2.5" fill="#7fa79b">P / 04 — GENERATIVE AI</text>
+  <text x="36" y="40" font-family="Consolas, 'Courier New', monospace" font-size="13" letter-spacing="2.5" fill="#7fa7b8">P / 04 — GENERATIVE AI</text>
   <text x="564" y="40" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="13" letter-spacing="2.5" fill="#d7a86e">NOISE → PREDICTION</text>
-  <text x="36" y="386" font-family="Consolas, 'Courier New', monospace" font-size="12" letter-spacing="2" fill="#6f938a">DIFFUSION MODELS · PYTORCH · HYDROLOGICAL KNOWLEDGE</text>
+  <text x="36" y="386" font-family="Consolas, 'Courier New', monospace" font-size="12" letter-spacing="2" fill="#6f93a5">DIFFUSION MODELS · PYTORCH · HYDROLOGICAL KNOWLEDGE</text>
 </svg>
